@@ -8,15 +8,23 @@ This is a NestJS application that implements CRUD operations for a **users** mod
 
 ## App Installation
   1. Clone the repository
-    git clone <your-repo-url>
-    cd <your-project-folder>
+  ```ts
+    git clone https://github.com/peehugoutam/SII-NESTJS.git
+    cd SII-NESTJS
+  ```
+    git clone https://github.com/peehugoutam/SII-NESTJS.git
+    cd SII-NESTJS
 
   2. Install dependencies
+  ```ts
+    npm i
+  ```
     npm i
 
   3. Start server
+  ```ts
     npm start
-
+  ```
 
 
 ---
